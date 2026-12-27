@@ -24,7 +24,7 @@
   "dependencies": {
     "@aicommerce/core": "workspace:*",
     "@aicommerce/db": "workspace:*",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "zod": "^4.6.7"
   }
 }
